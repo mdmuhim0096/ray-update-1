@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "358402814115",
+    "project_id": "ray-editor-a7f92",
+    "storage_bucket": "ray-editor-a7f92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358402814115:android:c8e1f0965d32f33af30f16",
+        "android_client_info": {
+          "package_name": "com.aistudio.cutframe.kxmpzq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCANIS8AhHYZvI5gZLz55SAHqcuacOli18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
